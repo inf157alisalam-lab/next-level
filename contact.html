@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Next Level Gaming Center</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a class="logo" href="index.html">NEXT LEVEL</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">n</button>
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a class="active" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main class="section page-section">
+<p class="eyebrow">GET IN TOUCH</p>
+<h1>Contact <span>Us</span></h1>
+<div class="contact-grid">
+<section class="card">
+<h2>Visit Us</h2>
+<p><strong>Location:</strong> Hillah, Babil, Iraq</p>
+<p><strong>Phone:</strong> <a href="tel:+9647722233316">+964 772 223 3316</a></p>
+</section>
+<section class="card">
+<h2>Send a Message</h2>
+<form id="contactForm">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" required>
+<label for="email">Your Email</label>
+<input type="email" id="email" name="email" required>
+<label for="message">Your Message</label>
+<textarea id="message" name="message" rows="5" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+<p id="formMessage" class="form-message" aria-live="polite"></p>
+</form>
+</section>
+</div>
+</main>
+<footer><p>© <span id="year"></span> Next Level Gaming Center. All rights reserved.</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
